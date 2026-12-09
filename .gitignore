@@ -1,0 +1,19 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Secrets and environment files
+.env
+.env.*
+!.env.example
+
+# Databricks local state
+.databrickscfg
+
+# Historical notebooks — excluded from public portfolio
+*_Legacy_Archive.py
